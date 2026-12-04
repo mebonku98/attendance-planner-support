@@ -60,3 +60,5 @@ footer { padding: 32px 20px 48px; color: var(--muted); text-align: center; }
   .lemon { left: 4px; right: auto; }
   .feature-grid { grid-template-columns: 1fr; margin-top: 42px; }
 }
+
+.download .button { margin-top: 14px; }
