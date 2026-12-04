@@ -61,4 +61,21 @@ footer { padding: 32px 20px 48px; color: var(--muted); text-align: center; }
   .feature-grid { grid-template-columns: 1fr; margin-top: 42px; }
 }
 
-.download .button { margin-top: 14px; }
+.portfolio-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: clamp(24px, 5vw, 42px);
+  padding: 7px 14px;
+  border: 1px solid rgba(31, 78, 111, .16);
+  border-radius: 999px;
+  color: #193957;
+  background: #fffdf7;
+  text-decoration: none;
+}
+.portfolio-back:hover { background: #e5f6ff; }
+.portfolio-mark { font-size: 1.45rem; font-weight: 800; letter-spacing: -.08em; }
+.portfolio-mark span { color: #ef8c7f; }
+.download { margin: 28px 0; background: #fff; text-align: center; }
+.download img { display: block; margin: 0 auto 14px; object-fit: contain; }
+.download .button { margin-top: 26px; }
